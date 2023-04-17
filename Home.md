@@ -9,6 +9,7 @@
 * ☑️ Definitions of done
 
 ## 🔍 Analyseren
+Tijdens de analysefase hebben we onze persoonlijke doelen besproken met elkaar en hebben we de vlakken in het Teamcanvas ingevuld. Hieronder zie je ons teamcanvas.
 ![Teamcanvas](https://user-images.githubusercontent.com/112857487/232454010-dc1c2e46-108a-478f-8eb6-297fe547a445.png)
 
 ### Samenwerken in Sprint
