@@ -11,6 +11,8 @@
 ## 🔍 Analyseren
 ![Teamcanvas](https://user-images.githubusercontent.com/112857487/232454010-dc1c2e46-108a-478f-8eb6-297fe547a445.png)
 
+### Samenwerken in Sprint
+
 ## 🎨 Ontwerpen
 
 ## 🔧 Bouwen
