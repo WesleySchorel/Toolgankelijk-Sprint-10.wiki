@@ -119,6 +119,11 @@ Pagespeed Insights Mobiel Uitslag:
 
 ![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/2a29e9cb-6667-4534-9a03-53600e1e2e32)
 
+We hebben de performance van de mobiel nu verbeterd door hetzelfde toe te passen als wat we hebben gedaan op desktop en de score die er nu uitkomt is 90.
+
+![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/528304d2-d964-4929-9697-9b54c6021ea4)
+
+
 Hier is het hele uitslag terug te lezen: https://pagespeed.web.dev/analysis/https-relieved-rose-donkey-cyclic-app/6xch3st08g?form_factor=mobile
 
 Ik heb de website door Badr laten testen. Hierdoor kwam ik erachter dat we nog een verbetering konden toepassen aan de toegankelijkheid van de navbar op mobiel. Ik heb dit opgelost door een overflow toe te voegen, dit past bij het design en maakt de pagina responsive.
