@@ -34,6 +34,10 @@ Met mijn team hebben we afgewogen wat nodig is, wat daarna verstandig is, en wat
 **Could have:**
 1. Oplopende progressie checklist
 
+### Samenwerking Methodes
+
+Als groepje hadden wij er voor gekozen om te werken volgens de Centralized workflow, dit betekent dat wij 1 repository aan maken en wij daar allemaal vervolgens collaborators in worden. Zodra wij dan collaborators zijn in het project kunnen wij vrij eenvoudig door middel van Github Desktop de repository lokaal clonen. Zodra wij vervolgens aanpassingen hebben gemaakt aan het project kunnen wij dit committen en pushen naar Github zodat het voor iedereen te zien en te pullen is. 
+
 ### Team Canvas
 Tijdens de analysefase hebben we onze persoonlijke doelen besproken met elkaar en hebben we de vlakken in het Teamcanvas ingevuld. Hieronder zie je ons teamcanvas.
 ![Teamcanvas](https://user-images.githubusercontent.com/112857487/232454010-dc1c2e46-108a-478f-8eb6-297fe547a445.png)
