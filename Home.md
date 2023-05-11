@@ -56,9 +56,11 @@ Ik ben met een schets te maken op papier.
 Wanneer ik tevreden was met de schetsen die ik gemaakt had op papaier, heb ik deze vervolgens uitgewerkt in Figma.
 
 Mijn figma design voor de home pagina, een combinatie van alle schetsen op papier.
+
 ![Vervoerregio Ontwerp 1 Homepagina](https://user-images.githubusercontent.com/112857487/233034396-148ac435-6a7b-4348-a707-7c641ee08293.png)
 
 Een schets gebaseerd op het instrumentarium/toolboard.
+
 ![Vervoerregio Ontwerp 3 Instrumentarium](https://user-images.githubusercontent.com/112857487/233034405-082b6568-6dfe-458d-a6a5-04ca72759bb7.png)
 
 De overzichts pagina's voor de pagina's waarop de websites van partners van Vervoerregio Amsterdam zichtbaar zullen zijn.
