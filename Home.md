@@ -40,6 +40,7 @@ Als groepje hadden wij er voor gekozen om te werken volgens de Centralized workf
 
 ### Team Canvas
 Tijdens de analysefase hebben we onze persoonlijke doelen besproken met elkaar en hebben we de vlakken in het Teamcanvas ingevuld. Hieronder zie je ons teamcanvas.
+
 ![Teamcanvas](https://user-images.githubusercontent.com/112857487/232454010-dc1c2e46-108a-478f-8eb6-297fe547a445.png)
 
 ### Code afspraken
@@ -49,6 +50,7 @@ Het compilen van de images, lazy loading en door middel van het picture element 
 
 ### Projectboard
 We hebben een projectboard aangemaakt. We zijn nagegaan wat we allemaal moesten doen om de website te maken. Dit hebben we verdeeld in allemaal taken die we vervolgens zijn gaan uitwerken. Dit heeft ons erg geholpen met het volgen van een goede planning. 
+
 ![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/6ae6857a-3653-4bf9-97a8-1f16f53007db)
 
 
@@ -68,6 +70,7 @@ Een schets gebaseerd op het instrumentarium/toolboard.
 ![Vervoerregio Ontwerp 3 Instrumentarium](https://user-images.githubusercontent.com/112857487/233034405-082b6568-6dfe-458d-a6a5-04ca72759bb7.png)
 
 De overzichts pagina's voor de pagina's waarop de websites van partners van Vervoerregio Amsterdam zichtbaar zullen zijn.
+
 ![Vervoerregio Ontwerp 2 2 Projectpagina](https://user-images.githubusercontent.com/112857487/233034410-35fd5d40-1b50-4084-9b79-c6910201e1e6.png)
 ![Vervoerregio Ontwerp 2 1 Projectpagina](https://user-images.githubusercontent.com/112857487/233034412-37ae820d-6fd6-49b2-83ea-d0d09b2b85e7.png)
 
@@ -109,9 +112,11 @@ We hebben op verschillende dingen getest. We hebben een performance test gedaan,
 Voor Vervoerregio Amsterdam heb ik door middel van Pagespeed Insights de website die ik gemaakt heb met mijn team getest op Performance. Hierin zag ik dat de dingen die mijn team heeft toegepast om de performance van de desktop versie van de website te verbeteren goed hebben uitgepakt. De score die onze website kreeg was 100 op desktop. De score van mobiel was lager, namelijk 80. Dit heeft dus nog verbeteringsmogelijkheden en we willen hier nog mee aan de slag gaan.
 
 Pagespeed Insights Desktop Uitslag:
+
 ![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/14d2fa9f-6d5b-4b9c-ae27-39bf0ecf164a)
 
 Pagespeed Insights Mobiel Uitslag:
+
 ![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/2a29e9cb-6667-4534-9a03-53600e1e2e32)
 
 Hier is het hele uitslag terug te lezen: https://pagespeed.web.dev/analysis/https-relieved-rose-donkey-cyclic-app/ukfe3p0j29?form_factor=desktop
