@@ -53,6 +53,22 @@ We hebben een projectboard aangemaakt. We zijn nagegaan wat we allemaal moesten 
 
 ![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/6ae6857a-3653-4bf9-97a8-1f16f53007db)
 
+### Kampvuur sessie
+
+Op vrijdag 12-5 heb ik samen met mijn team een kampvuur sessie gehouden. We zijn iedereen van het groepje langsgegaan en hebben besproken hoe we de samenwerking hebben ervaren. Daarna hebben we voor ieder lid twee tips en twee tops geven we hebben deze tips en tops met elkaar besproken.
+
+Op de foto's hieronder zie je de besproken tip en tops.
+
+![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/bc6c59dc-e824-4be1-9b61-8db39ff700d0)
+![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/2a5d14ef-a02e-4bc8-a034-66b0c64c5bd1)
+
+
+We hebben tijdens deze kampvuur sessie ook het projectboard bij gewerkt en onze wishlist/nice-to-haves toegevoegd.
+
+Hier onder zie je een screenshot van onze wishlist/nice-to-haves.
+![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/d2664155-1121-4fc9-a32c-dfdf7854c721)
+
+
 
 ## 🎨 Ontwerpen
 ### Ontwerpfase 
