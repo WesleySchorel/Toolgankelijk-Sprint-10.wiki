@@ -54,7 +54,7 @@ We hebben een projectboard aangemaakt. We zijn nagegaan wat we allemaal moesten 
 ![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/6ae6857a-3653-4bf9-97a8-1f16f53007db)
 
 ### Stand-ups
-Tijdens de stand-ups bekeken we de takenlijst, of controleerden we elkaar of iedereen nog toe kwam aan zijn taken. Hier heb ik feedback gegeven op het projectboard de links liepen meerdere regels door terwijl we het maar 1 regel wouden hebben. Dit hebben dus uiteindelijk opgelost.
+Tijdens de stand-ups bekeken we de takenlijst, of controleerden we elkaar of iedereen nog toe kwam aan zijn taken. Hier heb ik feedback gegeven op de projecten pagina, want de links liepen meerdere regels door terwijl we het maar 1 regel wouden hebben. Dit hebben dus uiteindelijk opgelost.
 
 ### Kampvuur sessie
 
