@@ -100,6 +100,7 @@ De overzichts pagina's voor de pagina's waarop de websites van partners van Verv
 ![Vervoerregio Ontwerp 2 2 Projectpagina](https://user-images.githubusercontent.com/112857487/233034410-35fd5d40-1b50-4084-9b79-c6910201e1e6.png)
 ![Vervoerregio Ontwerp 2 1 Projectpagina](https://user-images.githubusercontent.com/112857487/233034412-37ae820d-6fd6-49b2-83ea-d0d09b2b85e7.png)
 
+Mijn team en ik hebben allemaal schetsen gemaakt. We hebben besproken en onze mening over de schetsen en designs besproken. Ik heb al mijn ideeën uitgelegd. Mijn groepje vond dat mijn designs het beste paste bij de opdrachtgever en we hebben deze designs uiteindelijk uitgewerkt op de website.
 
 ## 🔧 Bouwen
 
