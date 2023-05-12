@@ -53,6 +53,9 @@ We hebben een projectboard aangemaakt. We zijn nagegaan wat we allemaal moesten 
 
 ![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/6ae6857a-3653-4bf9-97a8-1f16f53007db)
 
+### Stand-ups
+Tijdens de stand-ups bekeken we de takenlijst, of controleerden we elkaar of iedereen nog toe kwam aan zijn taken. Hier heb ik feedback gegeven op het projectboard de links liepen meerdere regels door terwijl we het maar 1 regel wouden hebben. Dit hebben dus uiteindelijk opgelost.
+
 ### Kampvuur sessie
 
 Op vrijdag 12-5 heb ik samen met mijn team een kampvuur sessie gehouden. We zijn iedereen van het groepje langsgegaan en hebben besproken hoe we de samenwerking hebben ervaren. Daarna hebben we voor ieder lid twee tips en twee tops geven we hebben deze tips en tops met elkaar besproken.
