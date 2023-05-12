@@ -59,6 +59,16 @@ We hebben een projectboard aangemaakt. We zijn nagegaan wat we allemaal moesten 
 
 Ik ben met een schets te maken op papier.
 
+Mobile schetsen:
+
+![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/63cd6eb0-d816-4a69-8199-ad7fdfe5d571)
+
+Desktop schetsen:
+
+![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/6e068af7-ccc3-41bc-9fc7-8ee8e86fda70)
+
+![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/16c9836f-9859-43ed-800d-7705abc472d0)
+
 Wanneer ik tevreden was met de schetsen die ik gemaakt had op papaier, heb ik deze vervolgens uitgewerkt in Figma.
 
 Mijn figma design voor de home pagina, een combinatie van alle schetsen op papier.
