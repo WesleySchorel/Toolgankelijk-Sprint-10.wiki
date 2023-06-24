@@ -106,7 +106,7 @@ De overzichts pagina's voor de pagina's waarop de websites van partners van Verv
 Mijn team en ik hebben allemaal schetsen gemaakt. We hebben besproken en onze mening over de schetsen en designs besproken. Ik heb al mijn ideeën uitgelegd. Mijn groepje vond dat mijn designs het beste paste bij de opdrachtgever en we hebben deze designs uiteindelijk uitgewerkt op de website.
 
 ## 🔧 Bouwen
-
+### Lazy Loading
 De performance hebben we omlaag proberen te halen door de performance van onderandere de afbeeldingen te verbeteren. Door gebruik te maken van van lazy loading worden alleen de relevante afbeeldingen op dat moment geladen, waardoor de laadtijd van de website wordt verminderd. Daarnaast zorgt het aanpassen van de afbeeldingsgrootte ervoor dat alleen de noodzakelijke gegevens worden geladen, wat voor een verbeterde laadsnelheid zorgt.
 
 Een voorbeeld van lazy loading:
@@ -114,7 +114,10 @@ Een voorbeeld van lazy loading:
 <img id="uitleg-container-wide-img" src="/assets/wettelijk.png" loading="lazy" alt="Foto over de wettelijke achtergrond">
 ```
 
-Een voorbeeld:
+### Responsive Images
+We hebben responsive images toegepast om verschillende formaten of versies van een foto in te laden, afhankelijk van de viewport breedte. Op kleinere schermen wordt een bijgesneden afbeelding weergegeven in plaats van de originele afbeelding, aangezien de originele foto niet volledig zichtbaar is op mobiele versies. Deze implementatie zorgt ervoor dat op mobiele apparaten de kleinere afbeeldingen worden geladen, wat de prestaties verbetert.
+
+Een voorbeeld van responsive images:
 
 ```html
             <picture id="uitleg-container-wide-img"> 
