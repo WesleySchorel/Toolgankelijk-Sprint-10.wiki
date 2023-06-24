@@ -132,7 +132,8 @@ Een voorbeeld van responsive images:
             </picture>
 ```
 
-We hebben overal width's en height's aan toegevoegd zodat er geen content shifts zullen plaats vinden op de website.
+### Layout Shifts
+We hebben overal width's en height's aan toegevoegd zodat er geen onverwachte verschuivingen plaatsvinden tijdens het laden van de pagina. Hierdoor wordt een stabiele en consistente layout bereikt.
 
 ## 🚀 Integreren
 Tijdens de integratie heb ik onze website online gezet via cyclic.sh. Hiervoor heb ik net zoals de vorige keer een ouder project offline gehaald, maar dit probleem zal binnenkort verholpen zijn wanneer mijn cyclic account een student account zal zijn.
