@@ -168,6 +168,12 @@ Ik heb de website door Badr laten testen. Hierdoor kwam ik erachter dat we nog e
   overflow-y: hidden;
 ```
 
+# Feedback opdrachtgever
+De opdrachtgever was erg tevreden over ons design. Echter hadden ze liever dat het driehoekje in de navbar er niet zat. We hebben toen uitgelegd dat het er een designkeuze was, maar dit wouden ze liever niet, want het viel net buiten hun huisstijl. 
+
+![image](https://github.com/WesleySchorel/performance-matters-optimized-website/assets/112857487/d9fc48a3-4792-48a9-a5b5-325578a29f6f)
+
+
 ## ☑️ Definitions of done
 *  [✅] Je hebt met een team aan de opdracht van een opdrachtgever gewerkt
 *  [✅] Je website is online gepubliceerd
